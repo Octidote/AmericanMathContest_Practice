@@ -1,0 +1,4 @@
+使用说明：
+直接运行 sustainable_tourism_main.py 文件后，按要求输入相应的操作，程序会自动计算数据并且绘制图标
+若单独运行 sustainable_tourism_complete_fixed.py 文件或者 constraints_visualization.py 文件，也可以生成对应图像
+当文件运行结束后，生成的结果也会自动保存为 JSON 格式文件，你可以打开 sustainable_tourism_complete_results.json 文件查看相对应的运行结果
