@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-01-25T23:43:53.355165",
+  "optimization_success": true,
+  "optimal_investment": {
+    "environment": 1.000970713674876,
+    "infrastructure": 2.0137515636429777,
+    "community": 1.000012712350967
+  },
+  "performance_metrics": {
+    "visitors": 1770248.6209587161,
+    "revenue": 418752311.28778434,
+    "emissions": 29412.333740101643,
+    "pressure": 0.8141152390140259,
+    "satisfaction": 78.25848450509332,
+    "budget": 3.823737021270827,
+    "env_investment": 1.000970713674876,
+    "infra_investment": 2.0137515636429777,
+    "community_investment": 1.000012712350967,
+    "total_investment": 4.0147349896688205
+  },
+  "constraint_violations": [],
+  "model_parameters": {
+    "base_visitors": 1670000,
+    "base_revenue": 375000000.0,
+    "tax_rate": 12.0,
+    "investment_ratio": 0.18
+  }
+}
