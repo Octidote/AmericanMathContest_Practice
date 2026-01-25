@@ -1,0 +1,2 @@
+# AmericanMathContest_Practice
+美赛练习题代码
